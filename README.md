@@ -1,8 +1,8 @@
 # bradwoods.io
 
-[https://bradwoods.io](https://bradwoods.io)
+[bradwoods.io](https://bradwoods.io)
 
-## Quick Start:
+## Start dev server:
 
 ```
 npm install && npm run dev
